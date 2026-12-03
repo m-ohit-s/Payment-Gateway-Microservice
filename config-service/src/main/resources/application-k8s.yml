@@ -1,0 +1,20 @@
+spring:
+  cloud:
+    discovery:
+      enabled: false
+    config.server.git:
+      uri: ${GIT_CONFIG_REPO}
+      username: ${GIT_CONFIG_USERNAME}
+      password: ${GIT_CONFIG_PASSWORD}
+      default-label: ${GIT_CONFIG_DEFAULT_BRANCH}
+
+eureka:
+  client:
+    enabled: false
+    register-with-eureka: false
+    fetch-registry: false
+
+management:
+  zipkin:
+    tracing:
+      endpoint: http://zipkin.razorpay-core.svc.cluster.local:9411/api/v2/spans

@@ -1,0 +1,30 @@
+spring:
+  application:
+    name: config-service
+
+  cloud:
+    config.server.git:
+      uri: ${GIT_CONFIG_REPO}
+      username: ${GIT_CONFIG_USERNAME}
+      password: ${GIT_CONFIG_PASSWORD}
+      default-label: ${GIT_CONFIG_DEFAULT_BRANCH}
+
+server.port: 8888
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,prometheus
+  health:
+    config:
+      enabled: false
+  tracing:
+    sampling:
+      probability: 1.0
+    zipkin:
+      tracing:
+        endpoint: http://localhost:9411/api/v2/spans
+    metrics:
+      tags:
+        application: ${spring.application.name}

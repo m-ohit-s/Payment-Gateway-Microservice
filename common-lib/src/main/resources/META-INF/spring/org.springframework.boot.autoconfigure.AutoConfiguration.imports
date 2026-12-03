@@ -1,0 +1,6 @@
+com.myspace.payment_gateway.commonlib.idempotency.SharedResilienceAutoConfiguration
+com.myspace.payment_gateway.commonlib.audit.SharedAuditAutoConfiguration
+com.myspace.payment_gateway.commonlib.config.SharedKafkaAutoConfiguration
+com.myspace.payment_gateway.commonlib.util.SharedSecurityAutoConfiguration
+com.myspace.payment_gateway.commonlib.exceptions.SharedExceptionAutoConfiguration
+com.myspace.payment_gateway.commonlib.web.SharedWebFilterAutoConfiguration
