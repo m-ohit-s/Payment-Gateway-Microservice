@@ -101,11 +101,11 @@ spec:
                   key: VAULT_DB_PASSWORD
           resources:
             requests:
-              cpu: "100m"
-              memory: "256Mi"
-            limits:
               cpu: "250m"
               memory: "512Mi"
+            limits:
+              cpu: "1"
+              memory: "1536Mi"
           volumeMounts:
             - name: pgdata
               mountPath: /var/lib/postgresql

@@ -27,7 +27,7 @@ public class CustomerService implements ICustomerService {
         if (email == null || email.isBlank()) {
             return null;
         }
-        return customerRepository.findByMerchant_IdOrEmail(merchantId, email).map(
+        return customerRepository.findByMerchant_IdAndEmailForUpdate(merchantId, email).map(
                 Customer::getId
         ).orElseGet(() -> createNew(merchantId, email, name, phone));
     }

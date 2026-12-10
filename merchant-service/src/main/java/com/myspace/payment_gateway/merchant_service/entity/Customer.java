@@ -14,6 +14,9 @@ import java.util.UUID;
         indexes = {
                 @Index(name = "idx_customer_merchant_id", columnList = "merchant_id"),
                 @Index(name = "idx_customer_email", columnList = "email"),
+        },
+        uniqueConstraints = {
+                @UniqueConstraint(name = "unique_customer_merchant", columnNames = "merchant_id,email")
         }
 )
 @Getter
